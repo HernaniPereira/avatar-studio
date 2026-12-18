@@ -52,7 +52,8 @@ Thumbs.db
 !.vscode/extensions.json
 *.pem
 
-# Claude Code local state (agents, skills and settings.json ARE committed)
+# Claude Code: un-ignore the project folder (a global gitignore may hide it), skip local state
+!.claude/
 .claude/settings.local.json
 .claude/worktrees/
 .claude/workflow-map/
