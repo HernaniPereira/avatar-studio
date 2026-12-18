@@ -9,7 +9,7 @@ Management REST API for writes), Auth.js, Vitest + RTL, Playwright + axe, Lighth
 
 ## Commands (once scaffolded)
 
-- `npm run dev` · `npm run lint` · `npx tsc --noEmit` · `npm test` (Vitest) · `npx playwright test` · `npm run build`
+- `npm run dev` · `npm run lint` · `npm run typecheck` (`next typegen` + `tsc --noEmit`) · `npm test` (Vitest) · `npx playwright test` · `npm run build`
 
 ## Conventions
 

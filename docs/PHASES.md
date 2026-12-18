@@ -24,9 +24,9 @@ code.
 **Exit criteria:** a placeholder landing page is live on Vercel, deployed by GitHub Actions, and `main` only
 accepts PRs that pass CI.
 
-- [ ] (#1) **Scaffold** with `create-next-app`: TypeScript (strict), Tailwind, ESLint, App Router, `src/` folder.
+- [x] (#1) **Scaffold** with `create-next-app`: TypeScript (strict), Tailwind, ESLint, App Router, `src/` folder.
 - [ ] (#2) **Protect `main`**: PR-only, required CI checks, Conventional Commits (commitlint).
-- [ ] (#3) **CI** `.github/workflows/ci.yml` on every PR: `npm ci`, lint, `tsc --noEmit`, tests, `next build`.
+- [x] (#3) **CI** `.github/workflows/ci.yml` on every PR: `npm ci`, lint, `tsc --noEmit`, tests, `next build`.
 - [ ] (#4) **Deploy** `.github/workflows/deploy.yml` to Vercel with the Vercel CLI (`vercel pull` / `build --prebuilt`
       / `deploy`) and a `VERCEL_TOKEN` secret; turn on **Dependabot**.
 - [ ] (#5) **Placeholder landing page** deployed; live URL in the README.
