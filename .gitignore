@@ -1,0 +1,65 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# production / standalone builds
+build/
+dist/
+
+# testing
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.lighthouseci/
+
+# env files (secrets: Contentful tokens, Auth.js secret, Vercel token)
+.env
+.env*.local
+.env.*
+!.env.example
+
+# deploy tooling
+.vercel/
+.azure/
+
+# typescript
+*.tsbuildinfo
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.pem
+
+# Claude Code local state (agents, skills and settings.json ARE committed)
+.claude/settings.local.json
+.claude/worktrees/
+.claude/workflow-map/
+.claude/workflow-map.*
+
+# local evidence for PRs (screenshots), never committed
+.pr-evidence/
+
+# private planning notes (personal context, not for the public repo)
+nextjs-portfolio-project-plan.md
