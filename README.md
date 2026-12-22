@@ -3,7 +3,7 @@
 A public **avatar builder** and an **admin dashboard** for managing avatar parts and categories, built with
 Next.js (App Router), TypeScript, Tailwind CSS and Contentful.
 
-> Work in progress. Live URL coming with Phase 1.
+**Live:** https://avatar-studio-nine-ivory.vercel.app
 
 ## Roadmap
 

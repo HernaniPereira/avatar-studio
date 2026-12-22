@@ -29,7 +29,7 @@ accepts PRs that pass CI.
 - [x] (#3) **CI** `.github/workflows/ci.yml` on every PR: `npm ci`, lint, `tsc --noEmit`, tests, `next build`.
 - [x] (#4) **Deploy** `.github/workflows/deploy.yml` to Vercel with the Vercel CLI (`vercel pull` / `build --prebuilt`
       / `deploy`) and a `VERCEL_TOKEN` secret; turn on **Dependabot**.
-- [ ] (#5) **Placeholder landing page** deployed; live URL in the README.
+- [x] (#5) **Placeholder landing page** deployed; live URL in the README.
 
 ## Phase 2 · Content & public pages
 
